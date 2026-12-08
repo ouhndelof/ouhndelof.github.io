@@ -3,47 +3,42 @@
     "foodIntoleranceInfo": "Alle toastene kan lages med glutenfritt brød mot et tillegg på kr 15. (Åpent kjøkken. Spor kan forekomme.)",
     "foodCategories": [
         {
-            "foodCategory": "Åpen toast",
+            "foodCategory": "Toast",
             "foodItems": [
                 {
                     "number": 1,
                     "name": "Karamellisert løk & sjampinjong",
                     "description": "brie, mozzarella & parmesan",
-                    "price": 149,
+                    "price": 153,
                     "allergens": "B, Fi, Hv, Me og R. Kan inneholde spor av Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
-                    "number": 16,
-                    "name": "Hummus, soltørkede tomater & oliven (vegansk)",
-                    "description": "jalapenos & ristede solsikkefrø",
-                    "price": 149,
-                    "allergens": "Hv, R, Ses og Su. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, Me, nøtter, Sel, Sen og Sp."
-                }
-            ]
-        },
-        {
-            "foodCategory": "Toast",
-            "foodItems": [
+                    "number": 2,
+                    "name": "Pig fat greek",
+                    "description": "pulled pork, tzatziki, mozzarella, tomat & rødløk",
+                    "price": 179,
+                    "allergens": "B, Hv, Me, R, Sel, Sen, Soy og Su. Kan inneholde spor av Ha, Ka, nøtter, Ses og Sp."
+                },
                 {
                     "number": 3,
                     "name": "Tunfiskrøre, tomat & cheddar",
                     "description": "vårløk, dill, majones, lime & oliven",
-                    "price": 177,
+                    "price": 179,
                     "allergens": "Egg, Fi, Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
                     "number": 4,
                     "name": "Kylling & comté",
-                    "description": "skinke, mozzarella, tomat & majonessennep",
-                    "price": 167,
+                    "description": "mozzarella, tomat & majonessennep",
+                    "price": 169,
                     "allergens": "Egg, Hv, Me, R, Sen og Su. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
                     "number": 5,
                     "name": "Kylling & bacon",
                     "description": "soltørkede tomater, cheddar, mozzarella, parmesan & pesto rosso",
-                    "price": 172,
-                    "allergens": "Hv, M, Me og R. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, nøtter, Pen, Sel, Sen, Ses og Sp.",
+                    "price": 174,
+                    "allergens": "Hv, Kn, M, Me og R. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, nøtter, Pen, Sel, Sen, Ses og Sp.",
                     "isOnEveningMenuWeb": true,
                     "isOnEveningMenuPrint": true
                 },
@@ -51,13 +46,13 @@
                     "number": 6,
                     "name": "Mortadella, tomat & Buffalo Mozzarella (kan fås som vegetar)",
                     "description": "grønn pesto & basilikum",
-                    "price": 178,
+                    "price": 179,
                     "allergens": "Hv, Me (bøffelmelk), R, nøtter (cashew). Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, nøtter, Pen, Sel, Sen, Ses og Sp."
                 },
                 {
                     "number": 7,
                     "name": "Taleggio, blåmuggost & brie",
-                    "price": 167,
+                    "price": 169,
                     "allergens": "Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp.",
                     "isOnEveningMenuWeb": true,
                     "isOnEveningMenuPrint": true
@@ -66,7 +61,7 @@
                     "number": 8,
                     "name": "Comté, cheddar & skinke",
                     "description": "paprika, sennep & jalapenos",
-                    "price": 167,
+                    "price": 169,
                     "allergens": "Hv, Me, R, Sen og Su. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp.",
                     "isOnEveningMenuWeb": true,
                     "isOnEveningMenuPrint": true
@@ -75,7 +70,7 @@
                     "number": 9,
                     "name": "Chevre, mozzarella & skinke",
                     "description": "pære, valnøtter, timian & honning",
-                    "price": 167,
+                    "price": 169,
                     "allergens": "Hv, Me, R og Vn. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
@@ -84,15 +79,22 @@
                     "description": "mozzarella, cheddar & skinke",
                     "priceCategories": [
                         {
-                            "price": 91,
+                            "price": 92,
                             "category": "l"
                         },
                         {
-                            "price": 124,
+                            "price": 126,
                             "category": "s"
                         }
                     ],
                     "allergens": "Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
+                },
+                {
+                    "number": 16,
+                    "name": "Hummus, soltørkede tomater & oliven (vegansk, åpen toast)",
+                    "description": "jalapenos & ristede solsikkefrø",
+                    "price": 152,
+                    "allergens": "Hv, R, Ses og Su. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, Me, nøtter, Sel, Sen og Sp."
                 },
                 {
                     "number": 17,
@@ -107,8 +109,8 @@
                     "number": 18,
                     "name": "Guttas grønnløkka",
                     "description": "kylling, bacon, avokado, soltørkede tomater, cheddar, mozzarella, parmesan & pesto rosso",
-                    "price": 181,
-                    "allergens": "Egg, Hv, M, Me og R. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, nøtter, Pen, Sel, Sen, Ses og Sp."
+                    "price": 182,
+                    "allergens": "Egg, Hv, Kn, M, Me og R. Kan inneholde spor av B, Blø, Fi, Ha, Ka, Ska, nøtter, Pen, Sel, Sen, Ses og Sp."
                 },
                 {
                     "number": 19,
@@ -116,11 +118,11 @@
                     "description": "mozzarella & cheddar",
                     "priceCategories": [
                         {
-                            "price": 87,
+                            "price": 88,
                             "category": "l"
                         },
                         {
-                            "price": 121,
+                            "price": 123,
                             "category": "s"
                         }
                     ],
@@ -130,14 +132,14 @@
                     "number": 21,
                     "name": "Knut Anders",
                     "description": "desserttoast Nutella, blåbær, banan og jordbær",
-                    "price": 119,
+                    "price": 121,
                     "allergens": "Hn, Hv, Me, R, Soy. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
                     "number": 22,
-                    "name": "Søster",
+                    "name": "Søster Anna",
                     "description": "Taleggio, blåmuggost, brie, kylling, valnøtter, timian & honning",
-                    "price": 172,
+                    "price": 174,
                     "allergens": "Hv, Me, R, Vn. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 }
             ]
@@ -199,27 +201,27 @@
                     "number": 11,
                     "name": "Avokado & posjert egg",
                     "description": "Rødløk, tomat, persille & lime",
-                    "price": 167,
+                    "price": 168,
                     "allergens": "Egg, Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
                     "number": 12,
                     "name": "Eggerøre & bacon",
-                    "price": 167,
+                    "price": 168,
                     "allergens": "Egg, Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
                     "number": 13,
                     "name": "Avokado & posjert egg + yoghurt",
                     "description": "Rødløk, tomat, persille & lime. Rørte bær & granola",
-                    "price": 208,
+                    "price": 209,
                     "allergens": "B, Egg, Ha, Hv, Me og R. Kan inneholde spor av B, Ka, nøtter, Pen, Ses, Soy og Sp."
                 },
                 {
                     "number": 14,
                     "name": "Eggerøre & bacon + yoghurt",
                     "description": "Rørte bær & granola",
-                    "price": 208,
+                    "price": 209,
                     "allergens": "B, Egg, Ha, Hv, Me og R. Kan inneholde spor av B, Ka, nøtter, Pen, Ses, Soy og Sp."
                 },
                 {
@@ -233,7 +235,7 @@
                     "number": 20,
                     "name": "Frankies spesial",
                     "description": "Avokado, bacon, to posjerte egg, rødløk, tomat, persille & lime",
-                    "price": 197,
+                    "price": 198,
                     "allergens": "Egg, Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 }
             ]
@@ -446,7 +448,7 @@
                     "name": "Cola",
                     "priceCategories": [
                         {
-                            "price": 57,
+                            "price": 58,
                             "category": "33 cl"
                         }
                     ],
@@ -456,7 +458,7 @@
                     "name": "Cola uten sukker",
                     "priceCategories": [
                         {
-                            "price": 57,
+                            "price": 58,
                             "category": "33 cl"
                         }
                     ],
@@ -537,7 +539,7 @@
                     "name": "Fredrikstad pilsner 4,7\u00a0%",
                     "priceCategories": [
                         {
-                            "price": 97,
+                            "price": 98,
                             "category": "40\u00a0cl"
                         },
                         {
