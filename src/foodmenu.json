@@ -77,16 +77,8 @@
                     "number": 10,
                     "name": "Oscars toast for kule kidz",
                     "description": "mozzarella, cheddar & skinke",
-                    "priceCategories": [
-                        {
-                            "price": 92,
-                            "category": "l"
-                        },
-                        {
-                            "price": 126,
-                            "category": "s"
-                        }
-                    ],
+                    "price": 126,
+                    "childPrice": 92,
                     "allergens": "Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {
@@ -116,16 +108,8 @@
                     "number": 19,
                     "name": "Sophies toast for kule kidz",
                     "description": "mozzarella & cheddar",
-                    "priceCategories": [
-                        {
-                            "price": 88,
-                            "category": "l"
-                        },
-                        {
-                            "price": 123,
-                            "category": "s"
-                        }
-                    ],
+                    "price": 123,
+                    "childPrice": 88,
                     "allergens": "Hv, Me og R. Kan inneholde spor av B, Ha, Ka, nøtter, Ses og Sp."
                 },
                 {

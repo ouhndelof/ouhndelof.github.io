@@ -96,6 +96,9 @@
             if foodItem.price then
                 itemName = itemName .. ' ' .. foodItem.price .. ',-'
             end
+            if foodItem.childPrice then
+                itemName = itemName .. ' (' .. [[\emph{\textmd{barn:}}]] .. [[\,]] .. foodItem.childPrice .. ',-)'
+            end
             if foodItem.priceCategories then
                 for i, priceCategory in ipairs(foodItem.priceCategories) do
                     itemName = itemName .. ' ' .. [[\emph{\textmd{]] .. priceCategory.category .. [[:}}]] .. [[\,]] .. priceCategory.price .. ',-'

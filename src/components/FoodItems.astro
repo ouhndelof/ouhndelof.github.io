@@ -9,6 +9,7 @@ const { foodItems, noDescription } = Astro.props;
                 {foodItem.number && foodItem.number + '.'}
                 {foodItem.name}{(foodItem.price || foodItem.priceCategories) && '\u00a0\u00a0|\u00a0'}
                 {foodItem.price && foodItem.price + ',-'}
+                {foodItem.childPrice && <> (<span class="italic">barn:</span>&nbsp;{foodItem.childPrice},-)</>}
                 {foodItem.priceCategories &&
                     <ul class="price priceList">
                         {foodItem.priceCategories.map(priceCategory => (
