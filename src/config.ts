@@ -1,11 +1,11 @@
 export const social = [
     {
-        icon: 'mdi:instagram',
+        icon: 'instagram',
         title: 'Instagram',
         href: 'https://instagram.com/braudtoastbar',
     },
     {
-        icon: 'mdi:facebook',
+        icon: 'facebook',
         title: 'Facebook',
         href: 'https://www.facebook.com/braudtoastbar',
     },
